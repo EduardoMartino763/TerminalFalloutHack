@@ -1,0 +1,45 @@
+body{
+    background-color: black;
+    color: #00ff00;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1{
+    font-size: 40px;
+    letter-spacing: 4px;
+}
+
+#lista-palavras{
+    margin: 30px;
+    font-size: 20px;
+}
+
+input{
+    background-color: black;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+    padding: 10px;
+    font-size: 16px;
+    font-family: monospace;
+}
+
+button{
+    background-color: black;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: monospace;
+}
+
+button:hover{
+    background-color: #003300;
+}
+
+#resultado{
+    margin-top: 20px;
+    font-size: 18px;
+}

@@ -8,15 +8,27 @@ function gerarPalavra() {
 
     for (let i = 0; i < 9; i++) {
 
-        let indice =Math.floor(Math.random() * letras.length);
+        let indice = Math.floor(Math.random() * letras.length);
 
         let letraEscolhida = letras[indice];
 
         palavra = palavra + letraEscolhida;
     }
 
-    console.log(palavra);
+    return palavra;
 }
 
-gerarPalavra();
+let palavras = [];
+
+for (let i = 0; i < 10; i++) {
+
+    let novaPalavra = gerarPalavra();
+    palavras.push(novaPalavra);
+
+        }
+        palavras.forEach(function(palavra){
+            console.log(palavra);
+        });
+
+
 

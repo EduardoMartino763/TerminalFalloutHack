@@ -1,11 +1,37 @@
 async function Terminal() {
+
+const url = "https://api.api-ninjas.com/v1/randomword";
+
+const response = await fetch(url, {
+  headers: {
+    "X-Api-Key": "zzkpM3hm3mvGSUAXlgLcxwvMGb6mDCqp7rg2Pizr"
+  }
+});
+
+const data = await response.json();
+
+const palavra = data.word;
+
+const lista = document.getElementById("lista-palavras");
+
+const p = document.createElement("div");
+p.textContent = palavra.toUpperCase();
+
+lista.appendChild(p);
+
+}
+
+setInterval(Terminal, 2000);
+
+
+/*async function Terminal() {
     
-const url = 'https://palavras-aleatorias.p.rapidapi.com/words/5/2';
+const url = 'https://api.api-ninjas.com/v2/randomword';
 const options = {
     method: 'GET',
     headers: {
-        'x-rapidapi-key': '8fd852c5a6mshc098223d4de84b4p173792jsn26359bcae877',
-        'x-rapidapi-host': 'palavras-aleatorias.p.rapidapi.com'
+        'x-rapidapi-key': 'zzkpM3hm3mvGSUAXlgLcxwvMGb6mDCqp7rg2Pizr',
+        'x-rapidapi-host': 'api.api-ninjas.com'
     }
 };
 
@@ -17,7 +43,7 @@ try {
     console.error(error);
 }
 }
-setInterval(Terminal,5000)
+setInterval(Terminal,5000)*/
 
 
 

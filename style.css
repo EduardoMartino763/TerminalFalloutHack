@@ -43,3 +43,27 @@ button:hover{
     margin-top: 20px;
     font-size: 18px;
 }
+
+#lista-palavras div{
+    margin: 5px;
+    letter-spacing: 3px;
+}
+
+#terminal{
+    margin-top: 20px;
+    border-top: 1px solid #00ff00;
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+#lista-palavras{
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 5px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#lista-palavras div{
+    text-align: left;
+}
